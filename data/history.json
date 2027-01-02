@@ -91255,6 +91255,344 @@
           "category": "SLOW"
         }
       }
+    },
+    {
+      "timestamp": "2027-01-02T12:57:02+00:00",
+      "url_key": "root",
+      "strategy": "mobile",
+      "comment": "Автоматичне оновлення (GitHub Actions, 2027-01-02)",
+      "lab": {
+        "score": 71,
+        "lcp_ms": 3468.8596697416933,
+        "cls": 0.02555012290781751,
+        "fcp_ms": 2432.0075298980482,
+        "ttfb_ms": 160,
+        "tbt_ms": 398.4999999999982,
+        "si_ms": 8124.546727292294,
+        "tti_ms": 17333.125038237464,
+        "weight_bytes": 2662367,
+        "requests": 153,
+        "fetch_time": "2027-01-02T12:54:10.311Z"
+      },
+      "field": {
+        "scope": "page",
+        "overall_category": "AVERAGE",
+        "lcp_ms": {
+          "value": 1754,
+          "category": "FAST"
+        },
+        "inp_ms": {
+          "value": 260,
+          "category": "AVERAGE"
+        },
+        "cls": {
+          "value": 0.07,
+          "category": "FAST"
+        },
+        "fcp_ms": {
+          "value": 1745,
+          "category": "FAST"
+        },
+        "ttfb_ms": {
+          "value": 702,
+          "category": "FAST"
+        }
+      }
+    },
+    {
+      "timestamp": "2027-01-02T12:57:02+00:00",
+      "url_key": "root",
+      "strategy": "desktop",
+      "comment": "Автоматичне оновлення (GitHub Actions, 2027-01-02)",
+      "lab": {
+        "score": 89,
+        "lcp_ms": 697.0066733739216,
+        "cls": 0.012747357120387718,
+        "fcp_ms": 604.7022167742468,
+        "ttfb_ms": 480,
+        "tbt_ms": 137.5,
+        "si_ms": 3462.9004656284687,
+        "tti_ms": 4941.772372554302,
+        "weight_bytes": 5832704,
+        "requests": 162,
+        "fetch_time": "2027-01-02T12:54:38.455Z"
+      },
+      "field": {
+        "scope": "page",
+        "overall_category": "AVERAGE",
+        "lcp_ms": {
+          "value": 1615,
+          "category": "FAST"
+        },
+        "inp_ms": {
+          "value": 84,
+          "category": "FAST"
+        },
+        "cls": {
+          "value": 0.01,
+          "category": "FAST"
+        },
+        "fcp_ms": {
+          "value": 1577,
+          "category": "FAST"
+        },
+        "ttfb_ms": {
+          "value": 1407,
+          "category": "AVERAGE"
+        }
+      }
+    },
+    {
+      "timestamp": "2027-01-02T12:57:02+00:00",
+      "url_key": "en",
+      "strategy": "mobile",
+      "comment": "Автоматичне оновлення (GitHub Actions, 2027-01-02)",
+      "lab": {
+        "score": 74,
+        "lcp_ms": 2715.508536054741,
+        "cls": 0.02554102163572987,
+        "fcp_ms": 2430.0074690478987,
+        "ttfb_ms": 2748,
+        "tbt_ms": 391.5,
+        "si_ms": 12659.600726991092,
+        "tti_ms": 19206.804670337242,
+        "weight_bytes": 3086615,
+        "requests": 195,
+        "fetch_time": "2027-01-02T12:55:00.051Z"
+      },
+      "field": {
+        "scope": "page",
+        "overall_category": "SLOW",
+        "lcp_ms": {
+          "value": 2875,
+          "category": "AVERAGE"
+        },
+        "inp_ms": {
+          "value": 204,
+          "category": "AVERAGE"
+        },
+        "cls": {
+          "value": 0.03,
+          "category": "FAST"
+        },
+        "fcp_ms": {
+          "value": 2814,
+          "category": "AVERAGE"
+        },
+        "ttfb_ms": {
+          "value": 2358,
+          "category": "SLOW"
+        }
+      }
+    },
+    {
+      "timestamp": "2027-01-02T12:57:02+00:00",
+      "url_key": "en",
+      "strategy": "desktop",
+      "comment": "Автоматичне оновлення (GitHub Actions, 2027-01-02)",
+      "lab": {
+        "score": 86,
+        "lcp_ms": 692.0087474216978,
+        "cls": 0.013961487728404288,
+        "fcp_ms": 633.703334227398,
+        "ttfb_ms": 516,
+        "tbt_ms": 175.50000000000045,
+        "si_ms": 3987.9291346784203,
+        "tti_ms": 5516.3123046177025,
+        "weight_bytes": 6656884,
+        "requests": 206,
+        "fetch_time": "2027-01-02T12:55:24.439Z"
+      },
+      "field": {
+        "scope": "page",
+        "overall_category": "SLOW",
+        "lcp_ms": {
+          "value": 2345,
+          "category": "FAST"
+        },
+        "inp_ms": {
+          "value": 102,
+          "category": "FAST"
+        },
+        "cls": {
+          "value": 0.01,
+          "category": "FAST"
+        },
+        "fcp_ms": {
+          "value": 2293,
+          "category": "AVERAGE"
+        },
+        "ttfb_ms": {
+          "value": 1979,
+          "category": "SLOW"
+        }
+      }
+    },
+    {
+      "timestamp": "2027-01-02T12:57:02+00:00",
+      "url_key": "donate-ua",
+      "strategy": "mobile",
+      "comment": "Автоматичне оновлення (GitHub Actions, 2027-01-02)",
+      "lab": {
+        "score": 59,
+        "lcp_ms": 8626.01755227206,
+        "cls": 0.00974819382456679,
+        "fcp_ms": 2864.005376371622,
+        "ttfb_ms": 461,
+        "tbt_ms": 285.5000000000018,
+        "si_ms": 6039.026268311211,
+        "tti_ms": 25643.258582931805,
+        "weight_bytes": 5210953,
+        "requests": 174,
+        "fetch_time": "2027-01-02T12:55:45.263Z"
+      },
+      "field": {
+        "scope": "origin_fallback",
+        "overall_category": "SLOW",
+        "lcp_ms": {
+          "value": 2513,
+          "category": "AVERAGE"
+        },
+        "inp_ms": {
+          "value": 286,
+          "category": "AVERAGE"
+        },
+        "cls": {
+          "value": 0.02,
+          "category": "FAST"
+        },
+        "fcp_ms": {
+          "value": 2320,
+          "category": "AVERAGE"
+        },
+        "ttfb_ms": {
+          "value": 1919,
+          "category": "SLOW"
+        }
+      }
+    },
+    {
+      "timestamp": "2027-01-02T12:57:02+00:00",
+      "url_key": "donate-ua",
+      "strategy": "desktop",
+      "comment": "Автоматичне оновлення (GitHub Actions, 2027-01-02)",
+      "lab": {
+        "score": 52,
+        "lcp_ms": 4007.04210486789,
+        "cls": 0.00830908559420853,
+        "fcp_ms": 646.3279906654852,
+        "ttfb_ms": 163,
+        "tbt_ms": 507.674587183571,
+        "si_ms": 2395.553013174276,
+        "tti_ms": 6877.26312100836,
+        "weight_bytes": 9230977,
+        "requests": 176,
+        "fetch_time": "2027-01-02T12:56:09.109Z"
+      },
+      "field": {
+        "scope": "origin_fallback",
+        "overall_category": "SLOW",
+        "lcp_ms": {
+          "value": 2777,
+          "category": "AVERAGE"
+        },
+        "inp_ms": {
+          "value": 109,
+          "category": "FAST"
+        },
+        "cls": {
+          "value": 0.06,
+          "category": "FAST"
+        },
+        "fcp_ms": {
+          "value": 2427,
+          "category": "AVERAGE"
+        },
+        "ttfb_ms": {
+          "value": 1951,
+          "category": "SLOW"
+        }
+      }
+    },
+    {
+      "timestamp": "2027-01-02T12:57:02+00:00",
+      "url_key": "donate-en",
+      "strategy": "mobile",
+      "comment": "Автоматичне оновлення (GitHub Actions, 2027-01-02)",
+      "lab": {
+        "score": 100,
+        "lcp_ms": 1357.5,
+        "cls": 0,
+        "fcp_ms": 1227,
+        "ttfb_ms": 498,
+        "tbt_ms": 0,
+        "si_ms": 2547.015308843715,
+        "tti_ms": 1357.5,
+        "weight_bytes": 300347,
+        "requests": 46,
+        "fetch_time": "2027-01-02T12:56:38.900Z"
+      },
+      "field": {
+        "scope": "page",
+        "overall_category": "SLOW",
+        "lcp_ms": {
+          "value": 7903,
+          "category": "SLOW"
+        },
+        "inp_ms": null,
+        "cls": {
+          "value": 0.02,
+          "category": "FAST"
+        },
+        "fcp_ms": {
+          "value": 7759,
+          "category": "SLOW"
+        },
+        "ttfb_ms": {
+          "value": 3045,
+          "category": "SLOW"
+        }
+      }
+    },
+    {
+      "timestamp": "2027-01-02T12:57:02+00:00",
+      "url_key": "donate-en",
+      "strategy": "desktop",
+      "comment": "Автоматичне оновлення (GitHub Actions, 2027-01-02)",
+      "lab": {
+        "score": 100,
+        "lcp_ms": 436.0236074394644,
+        "cls": 0,
+        "fcp_ms": 345,
+        "ttfb_ms": 167,
+        "tbt_ms": 0,
+        "si_ms": 870.8477938358476,
+        "tti_ms": 445.12596818341086,
+        "weight_bytes": 328694,
+        "requests": 49,
+        "fetch_time": "2027-01-02T12:56:51.144Z"
+      },
+      "field": {
+        "scope": "page",
+        "overall_category": "SLOW",
+        "lcp_ms": {
+          "value": 7408,
+          "category": "SLOW"
+        },
+        "inp_ms": null,
+        "cls": {
+          "value": 0.0,
+          "category": "FAST"
+        },
+        "fcp_ms": {
+          "value": 7302,
+          "category": "SLOW"
+        },
+        "ttfb_ms": {
+          "value": 2690,
+          "category": "SLOW"
+        }
+      }
     }
   ]
 }
